@@ -7,6 +7,51 @@ A user script that adds various links to TF2 competitive leagues and TF2/Steam c
    * By default all sites are enabled.
    * Saving options will automatically refresh the page to display newly selected options.
 
+## Sites
+### Steam Community Sites
+[SteamRep](https://steamrep.com)
+
+[SteamDB](https://steamdb.info)
+
+[SteamID](https://steamid.uk)
+
+[VACBanned](http://vacbanned.com)
+
+[](http://)
+
+### TF2 Community Sites
+[Rep.TF](https://rep.tf)
+
+[Backpack.tf](https://backpack.tf)
+
+[Petrol.tf SourceBans](https://petrol.tf/sb/index.php)
+
+[Creators.tf SourceBans](https://bans.creators.tf/index.php)
+
+### TF2 Competitive League Sites
+[RGL.gg](https:///rgl.gg)
+
+[UGC](https://ugcleague.com)
+
+[ESEA](https://play.esea.net)
+
+[ETF2L](https://etf2l.org)
+
+[ozfortress](https://warzone.ozfortress.com)
+
+[Respawn League](https://respawnleague.com)
+
+### TF2 Competitive Communtiy Sites
+[](https://)
+[](https://)
+[](https://)
+[](https://)
+[](https://)
+[](https://)
+
+
+
+
 ## Screenshots
 ### Full Profile 
 ![TF2CLS Full Profile](https://github.com/l-Aad-l/userscripts/raw/master/TF2-Competitive-Links-for-Steam/tf2cls_full_profile_example.png)
