@@ -7,7 +7,7 @@ A user script that adds various links to TF2 competitive leagues and TF2/Steam c
    * By default all sites are enabled.
    * Saving options will automatically refresh the page to display newly selected options.
 
-## Sites
+## Supported Site Links
 ### Steam Community Sites
 [SteamRep](https://steamrep.com)
 
