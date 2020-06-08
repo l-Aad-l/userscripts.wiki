@@ -41,12 +41,19 @@ A user script that adds various links to TF2 competitive leagues and TF2/Steam c
 
 [Respawn League](https://respawnleague.com)
 
+[FACEIT](https://faceit.com)
+
 ### TF2 Competitive Communtiy Sites
-[](https://)
-[](https://)
-[](https://)
-[](https://)
-[](https://)
+[Logs.tf](https://logs.tf)
+
+[SizzlingStats](https://sizzlingstats.com)
+
+[Demos.tf](https://demos.tf)
+
+[HLPugs.tf](https://hlpugs.tf)
+
+[TF2Center](https://tf2center.com)
+
 [](https://)
 
 
