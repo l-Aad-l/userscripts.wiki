@@ -7,6 +7,32 @@ A user script that adds various links to TF2 competitive leagues and TF2/Steam c
    * By default all sites are enabled.
    * Saving options will automatically refresh the page to display newly selected options.
 
+
+|   Direct Install   |     Source Code      | GreasyFork  | OpenUserJS  |
+| :-------------------: | :---------------------: | :-------------: | :-------------: |
+| [Install][tf2cls-raw] | [Source][tf2cls-source] |  WIP | [OU][tf2cls-ou] |
+
+<!-- Wiki -->
+
+[tf2cls-wiki]: https://github.com/l-Aad-l/userscripts/wiki/TF2-Community-Links-for-Steam
+
+<!-- RAW -->
+
+[tf2cls-raw]: https://raw.githubusercontent.com/l-Aad-l/userscripts/master/TF2-Community-Links-for-Steam/TF2-Community-Links-Steam.user.js
+
+<!-- Source code -->
+
+[tf2cls-source]: https://github.com/l-Aad-l/userscripts/blob/master/TF2-Community-Links-for-Steam/TF2-Community-Links-Steam.user.js
+
+<!-- Greasyfork -->
+
+<!-- [tf2cls-gf]: -->
+
+<!-- OpenUserJS -->
+
+[tf2cls-ou]: https://openuserjs.org/scripts/Aad/TF2_Community_Links_for_Steam
+
+
 ## Supported Site Links
 ### Steam Community Sites
 [SteamRep](https://steamrep.com)
@@ -72,6 +98,9 @@ A user script that adds various links to TF2 competitive leagues and TF2/Steam c
 ![TF2CLS Padding](https://github.com/l-Aad-l/userscripts/raw/master/TF2-Community-Links-for-Steam/tf2cls_steam_padding_removed.png)
 
 ## Change Log
+### v0.1.6 - June 7, 2020
+* HTTPS support for RGL.gg
+* Renamed Competitive to Community
 ### v0.1.6 - June 7, 2020
 * Added [Creators.tf SourceBans](https://bans.creators.tf/index.php) link
 * Added license information to user script
